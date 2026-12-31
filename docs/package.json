@@ -37,6 +37,7 @@
     "fast-uri": "^3.1.4",
     "postcss": "^8.5.18",
     "svgo": "^4.0.2",
+    "domutils": "^4.1.0",
     "@babel/core": "^7.29.6",
     "@vitest/mocker": "^4.1.12"
   }
